@@ -19,5 +19,9 @@ You can use your Linux package manager or prefer manual installation (more detai
 `sudo pip install PyQt6 QCustomPlot_PyQt6 setuptools build`
 
 Get GPX Viewer sources from [downloads](https://github.com/salsergey/gpxviewer/releases) or checkout the latest development revision. Then run
-`python -m build` and `sudo pip install dist/gpxviewer-{your_version}*.whl`
+
+`python -m build`
+
+`sudo pip install dist/gpxviewer-{your_version}*.whl`
+
 from the sources directory to install GPX Viewer. On Linux the binary **gpxv** will be installed to the default path and _GPX Viewer_ shortcut should also appear in the application launcher menu. On Windows the executable **gpxv.exe** will be in the _Scripts_ folder of your Python installation.
