@@ -12,16 +12,16 @@
   * Python3
   * PyQt6
   * QCustomPlot_PyQt6 для Python
-  * Модули Setuptools и Build
+  * Модули python-build python-installer
 
 Под Linux можно использовать менеджер пакетов или установить зависимости вручную (подробнее о QCustomPlot_PyQt6 [здесь](https://github.com/salsergey/QCustomPlot-PyQt)). Для пользователей Windows доступен только последний способ. В этом случае нужно установить Python3 с [официального сайта](https://www.python.org) и использовать _pip_ для установки других пакетов с Python Package Index:
 
-`pip install PyQt6 QCustomPlot_PyQt6 setuptools build`
+`pip install PyQt6 QCustomPlot_PyQt6 build installer`
 
 Загрузите исходники GPX Viewer [отсюда](https://github.com/salsergey/gpxviewer/releases) или скачайте последнюю разрабатываемую версию. Затем выполните команды
 
-`python -m build`
+`python -m build --wheel`
 
-`sudo pip install dist/gpxviewer-{your_version}*.whl`
+`sudo python -m installer dist/*.whl`
 
 из директории с исходниками для установки GPX Viewer. Под Linux будет установлен исполняемый файл **gpxv** и создана запись _GPX Viewer_ в меню запуска приложений. Под Windows исполняемый файл **gpxv.exe** будет расположен в подпапке _Scripts_ в папке, куда установлен Python.
