@@ -14,7 +14,7 @@
   * QCustomPlot_PyQt6 для Python
   * Модули Setuptools и Build
 
-Под Linux можно использовать менеджер пакетов или установить зависимости вручную (подробнее о QCustomPlot_PyQt5 [здесь](https://github.com/salsergey/QCustomPlot-PyQt)). Для пользователей Windows доступен только последний способ. В этом случае нужно установить Python3 с [официального сайта](https://www.python.org) и использовать _pip_ для установки других пакетов с Python Package Index:
+Под Linux можно использовать менеджер пакетов или установить зависимости вручную (подробнее о QCustomPlot_PyQt6 [здесь](https://github.com/salsergey/QCustomPlot-PyQt)). Для пользователей Windows доступен только последний способ. В этом случае нужно установить Python3 с [официального сайта](https://www.python.org) и использовать _pip_ для установки других пакетов с Python Package Index:
 
 `pip install PyQt6 QCustomPlot_PyQt6 setuptools build`
 
