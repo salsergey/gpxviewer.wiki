@@ -10,14 +10,14 @@ The easiest way to start using GPX Viewer is to install the binary for your syst
 First of all make sure you have all the dependencies installed:
 
   * Python3
-  * PyQt5
-  * QCustomPlot_PyQt5 for Python
-  * Setuptools
+  * PyQt6
+  * QCustomPlot_PyQt6 for Python
+  * Setuptools and Build modules
 
-You can use your Linux package manager or prefer manual installation (more details about QCustomPlot_PyQt5 are [here](https://github.com/salsergey/QCustomPlot-PyQt)). The latter way is the only available for Windows users. In this case you should download Python3 from the [https://www.python.org official website] and use _pip_ to install other packages from Python Package Index:
+You can use your Linux package manager or prefer manual installation (more details about QCustomPlot_PyQt6 are [here](https://github.com/salsergey/QCustomPlot-PyQt)). The latter way is the only available for Windows users. In this case you should download Python3 from the [official website](https://www.python.org) and use _pip_ to install other packages from Python Package Index:
 
-`sudo pip install PyQt5 QCustomPlot_PyQt5 setuptools`
+`sudo pip install PyQt6 QCustomPlot_PyQt6 setuptools build`
 
 Get GPX Viewer sources from [downloads](https://github.com/salsergey/gpxviewer/releases) or checkout the latest development revision. Then run
-`sudo python3 setup.py install`
+`python -m build` and `sudo pip install dist/gpxviewer-{your_version}*.whl`
 from the sources directory to install GPX Viewer. On Linux the binary **gpxv** will be installed to the default path and _GPX Viewer_ shortcut should also appear in the application launcher menu. On Windows the executable **gpxv.exe** will be in the _Scripts_ folder of your Python installation.
